@@ -1,0 +1,7 @@
+torch
+torchaudio
+librosa
+soundfile
+openai-whisper
+pyannote.audio
+numpy

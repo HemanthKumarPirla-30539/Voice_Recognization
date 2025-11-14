@@ -1,0 +1,65 @@
+[
+  {
+    "target_audio": {
+      "text": " Don't forget to subscribe.",
+      "duration": [
+        0.0,
+        1.97
+      ]
+    },
+    "mixture_audio": {
+      "text": " Why would you not subscribe?",
+      "duration": [
+        0.0,
+        2.0
+      ]
+    },
+    "matched_duration": [
+      0.0,
+      2.0
+    ],
+    "similarity": 0.992
+  },
+  {
+    "target_audio": {
+      "text": " Don't forget to subscribe.",
+      "duration": [
+        0.0,
+        1.97
+      ]
+    },
+    "mixture_audio": {
+      "text": " Thank you.",
+      "duration": [
+        2.0,
+        4.0
+      ]
+    },
+    "matched_duration": [
+      2.0,
+      4.0
+    ],
+    "similarity": 0.933
+  },
+  {
+    "target_audio": {
+      "text": " Don't forget to subscribe.",
+      "duration": [
+        0.0,
+        1.97
+      ]
+    },
+    "mixture_audio": {
+      "text": " Thanks a lot.",
+      "duration": [
+        4.0,
+        6.0
+      ]
+    },
+    "matched_duration": [
+      4.0,
+      6.0
+    ],
+    "similarity": 0.922
+  }
+]
